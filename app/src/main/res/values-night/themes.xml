@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Use a Material 3 theme parent for night mode. -->
+    <style name="Theme.MyApplication" parent="android:Theme.Material.NoActionBar" />
+</resources>
